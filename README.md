@@ -9,3 +9,5 @@
 - ⚡ Fun fact: bananas are berries, but strawberries are not.
 ### 🛠️ Tech Stack
 ![My Skills](https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express,mongodb,git,github,vscode,postman,solidity,remix&theme=dark)
+
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=prachirajpurohit)
